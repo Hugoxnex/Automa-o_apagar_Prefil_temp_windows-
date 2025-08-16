@@ -1,0 +1,1 @@
+# Automa-o_apagar_Prefil_temp_windows-
